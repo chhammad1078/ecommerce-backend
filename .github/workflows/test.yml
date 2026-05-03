@@ -31,7 +31,7 @@ jobs:
           node-version: 18
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Run tests
         run: npm test
@@ -39,5 +39,5 @@ jobs:
           DB_HOST: localhost
           DB_PORT: 5432
           DB_USER: postgres
-          DB_PASSWORD: Hammad1099@!
+          DB_PASSWORD: postgres
           DB_NAME: ecommerce_test
